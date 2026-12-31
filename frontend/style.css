@@ -1,0 +1,239 @@
+
+/* GLOBAL THEME */
+
+.stApp {
+    background: #11111B;
+    color: #F9FAFB;
+    font-family: "Inter", sans-serif;
+}
+
+header[data-testid="stHeader"] {
+    background: #11111B;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1450px;
+}
+
+/* SIDEBAR */
+
+section[data-testid="stSidebar"] {
+    background: #171725;
+    border-right: 1px solid #29293D;
+}
+
+section[data-testid="stSidebar"] > div {
+    background: #171725;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #E5E7EB;
+}
+
+/* PAGE HEADINGS */
+
+h1 {
+    color: #FFFFFF !important;
+    font-weight: 750 !important;
+    letter-spacing: -1px;
+}
+
+h2, h3 {
+    color: #E9D5FF !important;
+    font-weight: 650 !important;
+}
+
+/* TEXT */
+
+p, label {
+    color: #D1D5DB;
+}
+
+/* METRIC CARDS */
+
+[data-testid="stMetric"] {
+    background: #202033;
+    border: 1px solid #34344A;
+    padding: 20px;
+    border-radius: 16px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #A1A1AA !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #A78BFA !important;
+    font-weight: 750;
+}
+
+/* BUTTONS */
+
+.stButton > button {
+    background: linear-gradient(135deg, #7C3AED, #9333EA);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 22px;
+    font-weight: 650;
+    transition: 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(135deg, #6D28D9, #7E22CE);
+    border: none;
+    color: white;
+    box-shadow: 0 0 18px #7C3AED55;
+}
+
+/* INPUT FIELDS */
+
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div[data-baseweb="select"] {
+    background: #202033;
+    color: #FFFFFF;
+    border-radius: 9px;
+}
+
+.stTextInput input,
+.stNumberInput input {
+    border: 1px solid #3B3B55;
+}
+
+/* SELECTBOX */
+
+div[data-baseweb="popover"] {
+    background: #202033;
+}
+
+div[data-baseweb="menu"] {
+    background: #202033;
+}
+
+/* FORM */
+
+[data-testid="stForm"] {
+    background: #171725;
+    border: 1px solid #34344A;
+    border-radius: 16px;
+    padding: 22px;
+}
+
+/* DATAFRAME */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #34344A;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* PLOTLY CHARTS */
+
+[data-testid="stPlotlyChart"] {
+    background: #171725;
+    border: 1px solid #29293D;
+    border-radius: 16px;
+    padding: 10px;
+}
+
+/* INFO / SUCCESS / WARNING */
+
+[data-testid="stAlert"] {
+    background: #202033;
+    border-radius: 12px;
+    border: 1px solid #34344A;
+}
+
+/* DIVIDER */
+
+hr {
+    border-color: #34344A;
+}
+
+/* DOWNLOAD BUTTON */
+
+.stDownloadButton > button {
+    background: #202033;
+    color: #C4B5FD;
+    border: 1px solid #7C3AED;
+    border-radius: 10px;
+}
+
+.stDownloadButton > button:hover {
+    background: #292943;
+    color: white;
+    border-color: #A78BFA;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #11111B;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4C1D95;
+    border-radius: 10px;
+}
+
+/* CAPTIONS */
+
+.stCaption {
+    color: #9CA3AF;
+}
+
+/* LINKS */
+
+a {
+    color: #A78BFA !important;
+}
+
+
+/* SIDEBAR BRANDING */
+
+.sidebar-brand {
+    background: linear-gradient(145deg, #202033, #171725);
+    border: 1px solid #39304F;
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 22px;
+}
+
+.sidebar-brand h2 {
+    color: #A78BFA !important;
+    font-size: 23px;
+    margin-bottom: 4px;
+}
+
+.sidebar-brand h4 {
+    color: #C4B5FD !important;
+    font-size: 14px;
+    margin-top: 18px;
+}
+
+.sidebar-brand p {
+    color: #A1A1AA;
+    font-size: 12px;
+}
+
+.sidebar-brand .model-name {
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.sidebar-brand .model-description {
+    color: #9CA3AF;
+    line-height: 1.5;
+}
+
+.sidebar-brand hr {
+    border-color: #39304F;
+}
