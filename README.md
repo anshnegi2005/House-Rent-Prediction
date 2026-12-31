@@ -139,10 +139,6 @@ The project uses a trained Machine Learning model to estimate house rent based o
 
 The model is integrated with FastAPI, allowing the Streamlit frontend to send property details and receive predicted rent values through an API.
 
-## 📸 Screenshots
-
-Add your project screenshots here.
-
 ## 👨‍💻 Author
 
 **Ansh Negi**
